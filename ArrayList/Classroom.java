@@ -48,17 +48,17 @@ public class Classroom {
     //    System.out.println(list.size());
     //    System.out.println(list.reversed());  //actual list reverse करते (list permanently बदलते).
 
-       //print the arrayList
-        // for(int i = 0 ; i < list.size(); i++){       //loop method → फक्त print करते, original list बदलत नाही.
-        //     System.out.print(list.get(i) + " ");
-        // }
-        // System.out.println();
-      
-       //print the reverse of an arrayList O(n)- linear time complexity
-            // for(int i = list.size() - 1 ; i >= 0; i-- ){     //loop method → फक्त reverse order मध्ये print करते, original list बदलत नाही.
-            //         System.out.print(list.get(i) + " ");
-            // } 
-            // System.out.println();
+        //print the arrayList
+                // for(int i = 0 ; i < list.size(); i++){       //loop method → फक्त print करते, original list बदलत नाही.
+                //     System.out.print(list.get(i) + " ");
+                // }
+                // System.out.println();
+        
+        //print the reverse of an arrayList O(n)- linear time complexity
+                // for(int i = list.size() - 1 ; i >= 0; i-- ){     //loop method → फक्त reverse order मध्ये print करते, original list बदलत नाही.
+                //         System.out.print(list.get(i) + " ");
+                // } 
+                // System.out.println();
 
     
 //Find the maximum in an ArrayList
