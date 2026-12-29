@@ -13,9 +13,10 @@ public class RemoveDupliatesFromString {
 
         return newString;
     }
+
+
     public static void main(String[] args) {
         String s = "ananta";
-      
         System.out.println(removeDuplicates(s));
     }
 }
